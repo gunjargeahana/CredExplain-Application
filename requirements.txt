@@ -1,0 +1,12 @@
+# CredExplain dependencies.
+# IMPORTANT: scikit-learn must be the version that SAVED credexplain_model.pkl.
+# In the environment where you trained, run:  pip3 show scikit-learn
+# then replace the line below with e.g.  scikit-learn==1.5.2
+scikit-learn
+streamlit>=1.40
+shap>=0.45
+pandas
+numpy
+matplotlib
+joblib
+pytest
