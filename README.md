@@ -122,9 +122,6 @@ skipped.
 Train on repayment outcomes, test on other lenders' data, check fairness across groups, add
 counterfactual advice, and add an access-controlled audit log.
 
-## Screenshots
-
-None yet. Run the app and add them under a `screenshots/` folder.
 
 ## Updating GitHub
 
