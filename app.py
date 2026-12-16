@@ -13,7 +13,7 @@ st.set_page_config(page_title="CredExplain", page_icon="🏦", layout="wide")
 PAGES = ["Dashboard", "New Assessment", "Assessment History", "About CredExplain"]
 
 
-# ---------- loading (done once, then cached) ----------
+# loading (done once, then cached)
 
 @st.cache_resource(show_spinner="Loading the saved model and SHAP explainer...")
 def load_bundle():
@@ -26,7 +26,7 @@ def load_ranges():
     return predictor.training_ranges()
 
 
-# ---------- button callbacks ----------
+# button callbacks
 
 def start_assessment():
     st.session_state["page"] = "New Assessment"
@@ -37,7 +37,7 @@ def clear_history():
     st.session_state["last"] = None
 
 
-# ---------- pages ----------
+# pages
 
 def page_dashboard():
     st.markdown(
@@ -277,7 +277,7 @@ tree models.
     )
 
 
-# ---------- main ----------
+# main
 
 def main():
     st.session_state.setdefault("page", "Dashboard")
